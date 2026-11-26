@@ -1,4 +1,5 @@
 {
+  "enabled": true,
   "eyebrow": "Cas clients",
   "title": "Des résultats, pas des logos.",
   "titleMuted": "Chaque cas est anonymisé, puis relu par le client.",

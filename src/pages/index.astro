@@ -12,20 +12,32 @@ import Engagements from '../components/Engagements.astro';
 import Insights from '../components/Insights.astro';
 import Contact from '../components/Contact.astro';
 import Footer from '../components/Footer.astro';
+// Chaque section a un interrupteur « Afficher cette section » dans Pages CMS (champ enabled).
+import heroData from '../content/accueil/hero.json';
+import constatData from '../content/accueil/constat.json';
+import plateformeData from '../content/accueil/plateforme.json';
+import demoData from '../content/accueil/demo.json';
+import solutionsData from '../content/accueil/solutions.json';
+import marcheData from '../content/accueil/marche.json';
+import casclientsData from '../content/accueil/cas-clients.json';
+import engagementsData from '../content/accueil/engagements.json';
+import insightsData from '../content/accueil/insights.json';
+import contactData from '../content/accueil/contact.json';
+const on = (d: { enabled?: boolean }) => d.enabled !== false;
 ---
 <Base>
   <div class="h-page">
     <Nav />
-    <Hero />
-    <Constat />
-    <Plateforme />
-    <Demo />
-    <Solutions />
-    <Marche />
-    <CasClients />
-    <Engagements />
-    <Insights />
-    <Contact />
+    {on(heroData) && <Hero />}
+    {on(constatData) && <Constat />}
+    {on(plateformeData) && <Plateforme />}
+    {on(demoData) && <Demo />}
+    {on(solutionsData) && <Solutions />}
+    {on(marcheData) && <Marche />}
+    {on(casclientsData) && <CasClients />}
+    {on(engagementsData) && <Engagements />}
+    {on(insightsData) && <Insights />}
+    {on(contactData) && <Contact />}
     <Footer />
   </div>
 </Base>
