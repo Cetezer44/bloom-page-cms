@@ -75,199 +75,204 @@ content:
           - { name: avatarAlt, label: Texte alternatif de la photo, type: string }
           - { name: portrait, label: Portrait (section contact), type: image, description: "Image de la médiathèque, ou adresse complète d'une image" }
 
-  - name: hero
-    label: "Accueil · 01 Hero"
-    type: file
-    path: src/content/accueil/hero.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: titleLine1, label: Titre, ligne 1, type: string }
-      - { name: titleLine2, label: Titre, ligne 2 (turquoise), type: string }
-      - { name: cta, label: Bouton principal, component: lien }
-      - { name: secondary, label: Bouton secondaire, component: lien }
-      - { name: intro, label: Introduction, type: text }
-      - { name: image, label: Visuel, type: image }
-      - { name: imageAlt, label: Texte alternatif du visuel, type: string }
-      - { name: annotations, label: Annotations sur le visuel, type: string, list: { min: 3, max: 3 } }
-      - { name: note, label: Mention sous le visuel, type: string }
-      - name: sovereignty
-        label: Rail souveraineté
-        type: object
-        list: { max: 4 }
+  # Dossier « Accueil » : une entrée par section de la page, dans l'ordre d'affichage.
+  - name: accueil
+    label: Accueil
+    type: group
+    items:
+      - name: hero
+        label: "01 · Hero"
+        type: file
+        path: src/content/accueil/hero.json
         fields:
-          - { name: label, label: Intitulé, type: string }
-          - { name: value, label: Valeur, type: text }
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: titleLine1, label: Titre, ligne 1, type: string }
+          - { name: titleLine2, label: Titre, ligne 2 (turquoise), type: string }
+          - { name: cta, label: Bouton principal, component: lien }
+          - { name: secondary, label: Bouton secondaire, component: lien }
+          - { name: intro, label: Introduction, type: text }
+          - { name: image, label: Visuel, type: image }
+          - { name: imageAlt, label: Texte alternatif du visuel, type: string }
+          - { name: annotations, label: Annotations sur le visuel, type: string, list: { min: 3, max: 3 } }
+          - { name: note, label: Mention sous le visuel, type: string }
+          - name: sovereignty
+            label: Rail souveraineté
+            type: object
+            list: { max: 4 }
+            fields:
+              - { name: label, label: Intitulé, type: string }
+              - { name: value, label: Valeur, type: text }
 
-  - name: constat
-    label: "Accueil · 02 Le constat"
-    type: file
-    path: src/content/accueil/constat.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: text }
-      - { name: titleMuted, label: Titre, suite en gris, type: text }
-      - { name: annotation, label: Annotation sur le visuel, type: string }
-      - { name: link, label: Bouton, component: lien }
-      - name: stats
-        label: Chiffres (3)
-        type: object
-        list: { min: 3, max: 3 }
+      - name: constat
+        label: "02 · Le constat"
+        type: file
+        path: src/content/accueil/constat.json
         fields:
-          - { name: value, label: Chiffre, type: string }
-          - { name: text, label: Texte, type: text }
-          - { name: source, label: Source, type: string }
-          - { name: image, label: Visuel associé, type: image }
-          - { name: imageAlt, label: Texte alternatif, type: string }
-
-  - name: plateforme
-    label: "Accueil · 03 La plateforme"
-    type: file
-    path: src/content/accueil/plateforme.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: text }
-      - { name: titleMuted, label: Titre, suite atténuée, type: text }
-      - { name: linkHref, label: Lien « Découvrir… », type: string }
-      - { name: illustration, label: Image de secours (sans WebGL), type: image }
-      - { name: illustrationAlt, label: Texte alternatif, type: string }
-      - { name: pill, label: Pastille du dernier verbe, type: string }
-      - name: steps
-        label: Verbes (4)
-        type: object
-        list: { min: 4, max: 4 }
-        fields:
-          - { name: name, label: Verbe, type: string }
-          - { name: text, label: Phrase, type: text }
-
-  - name: demo
-    label: "Accueil · 04 Démo"
-    type: file
-    path: src/content/accueil/demo.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: text }
-      - { name: titleMuted, label: Titre, suite en gris, type: text }
-      - { name: image, label: Fond du lecteur, type: image }
-      - { name: imageAlt, label: Texte alternatif, type: string }
-      - { name: ariaLabel, label: Libellé d'accessibilité du lecteur, type: string }
-      - { name: pill, label: Pastille, type: string }
-      - { name: duration, label: Durée affichée, type: string }
-      - name: chapters
-        label: Chapitres (4)
-        type: object
-        list: { min: 4, max: 4 }
-        fields:
-          - { name: time, label: Minutage, type: string }
-          - { name: label, label: Intitulé, type: string }
-      - { name: cta, label: Bouton, component: lien }
-      - { name: text, label: Texte, type: text }
-
-  - name: solutions
-    label: "Accueil · 05 Nos solutions"
-    type: file
-    path: src/content/accueil/solutions.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: text }
-      - { name: titleMuted, label: Titre, suite en gris, type: text }
-      - { name: tabs, label: Onglets, type: string, list: { min: 3, max: 3 } }
-
-  - name: marche
-    label: "Accueil · 06 Le marché"
-    type: file
-    path: src/content/accueil/marche.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: text }
-      - { name: note, label: Note, type: string }
-      - name: forecasts
-        label: Prévisions
-        type: object
-        list: true
-        fields:
-          - { name: year, label: Année, type: string }
-          - { name: text, label: Prévision, type: text }
-          - { name: source, label: Source, type: string }
-
-  - name: cas-clients
-    label: "Accueil · 07 Cas clients"
-    type: file
-    path: src/content/accueil/cas-clients.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: text }
-      - { name: titleMuted, label: Titre, suite en gris, type: text }
-      - { name: link, label: Lien « Tous les cas », component: lien }
-      - name: cases
-        label: Cas
-        type: object
-        list: true
-        fields:
-          - { name: color, label: Couleur de la carte, type: select, options: { values: [indigo, apricot, white] } }
-          - { name: pill, label: Pastille, type: string }
-          - { name: org, label: Organisation, type: string }
-          - { name: title, label: Résultat, type: text }
-          - { name: verbs, label: Verbes mobilisés, type: select, options: { multiple: true, values: [Comprendre, Prédire, Recommander, Agir] } }
-          - { name: href, label: Lien, type: string }
-
-  - name: engagements
-    label: "Accueil · 08 Nos engagements"
-    type: file
-    path: src/content/accueil/engagements.json
-    fields:
-      - { name: cardChip, label: Encart, pastille, type: string }
-      - { name: cardQuote, label: Encart, citation, type: text }
-      - { name: cardLink, label: Encart, lien, component: lien }
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: text }
-      - { name: titleMuted, label: Titre, suite en gris, type: text }
-      - name: items
-        label: Engagements
-        type: object
-        list: true
-        fields:
-          - { name: title, label: Engagement, type: string }
-          - { name: text, label: Texte, type: text }
-          - { name: image, label: Visuel affiché quand l'engagement est ouvert, type: image }
-          - { name: imageAlt, label: Texte alternatif, type: string }
-      - { name: button, label: Bouton, component: lien }
-
-  - name: insights
-    label: "Accueil · 09 Derniers insights"
-    type: file
-    path: src/content/accueil/insights.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: text }
-      - { name: titleMuted, label: Titre, suite en gris, type: text }
-      - { name: cursorLabel, label: Texte du curseur au survol, type: string }
-      - name: items
-        label: Articles
-        type: object
-        list: true
-        fields:
-          - { name: date, label: Date affichée, type: string }
-          - { name: theme, label: Thème, type: string }
+          - { name: eyebrow, label: Sur-titre, type: string }
           - { name: title, label: Titre, type: text }
-          - { name: image, label: Vignette au survol, type: image }
-          - { name: imageAlt, label: Texte alternatif, type: string }
-          - { name: href, label: Lien, type: string }
-      - name: brief
-        label: Briefing
-        type: object
+          - { name: titleMuted, label: Titre, suite en gris, type: text }
+          - { name: annotation, label: Annotation sur le visuel, type: string }
+          - { name: link, label: Bouton, component: lien }
+          - name: stats
+            label: Chiffres (3)
+            type: object
+            list: { min: 3, max: 3 }
+            fields:
+              - { name: value, label: Chiffre, type: string }
+              - { name: text, label: Texte, type: text }
+              - { name: source, label: Source, type: string }
+              - { name: image, label: Visuel associé, type: image }
+              - { name: imageAlt, label: Texte alternatif, type: string }
+
+      - name: plateforme
+        label: "03 · La plateforme"
+        type: file
+        path: src/content/accueil/plateforme.json
         fields:
-          - { name: label, label: Intitulé, type: string }
-          - { name: text, label: Texte, type: string }
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: title, label: Titre, type: text }
+          - { name: titleMuted, label: Titre, suite atténuée, type: text }
+          - { name: linkHref, label: Lien « Découvrir… », type: string }
+          - { name: illustration, label: Image de secours (sans WebGL), type: image }
+          - { name: illustrationAlt, label: Texte alternatif, type: string }
+          - { name: pill, label: Pastille du dernier verbe, type: string }
+          - name: steps
+            label: Verbes (4)
+            type: object
+            list: { min: 4, max: 4 }
+            fields:
+              - { name: name, label: Verbe, type: string }
+              - { name: text, label: Phrase, type: text }
+
+      - name: demo
+        label: "04 · Démo"
+        type: file
+        path: src/content/accueil/demo.json
+        fields:
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: title, label: Titre, type: text }
+          - { name: titleMuted, label: Titre, suite en gris, type: text }
+          - { name: image, label: Fond du lecteur, type: image }
+          - { name: imageAlt, label: Texte alternatif, type: string }
+          - { name: ariaLabel, label: Libellé d'accessibilité du lecteur, type: string }
+          - { name: pill, label: Pastille, type: string }
+          - { name: duration, label: Durée affichée, type: string }
+          - name: chapters
+            label: Chapitres (4)
+            type: object
+            list: { min: 4, max: 4 }
+            fields:
+              - { name: time, label: Minutage, type: string }
+              - { name: label, label: Intitulé, type: string }
+          - { name: cta, label: Bouton, component: lien }
+          - { name: text, label: Texte, type: text }
+
+      - name: solutions
+        label: "05 · Nos solutions"
+        type: file
+        path: src/content/accueil/solutions.json
+        fields:
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: title, label: Titre, type: text }
+          - { name: titleMuted, label: Titre, suite en gris, type: text }
+          - { name: tabs, label: Onglets, type: string, list: { min: 3, max: 3 } }
+
+      - name: marche
+        label: "06 · Le marché"
+        type: file
+        path: src/content/accueil/marche.json
+        fields:
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: title, label: Titre, type: text }
+          - { name: note, label: Note, type: string }
+          - name: forecasts
+            label: Prévisions
+            type: object
+            list: true
+            fields:
+              - { name: year, label: Année, type: string }
+              - { name: text, label: Prévision, type: text }
+              - { name: source, label: Source, type: string }
+
+      - name: cas-clients
+        label: "07 · Cas clients"
+        type: file
+        path: src/content/accueil/cas-clients.json
+        fields:
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: title, label: Titre, type: text }
+          - { name: titleMuted, label: Titre, suite en gris, type: text }
+          - { name: link, label: Lien « Tous les cas », component: lien }
+          - name: cases
+            label: Cas
+            type: object
+            list: true
+            fields:
+              - { name: color, label: Couleur de la carte, type: select, options: { values: [indigo, apricot, white] } }
+              - { name: pill, label: Pastille, type: string }
+              - { name: org, label: Organisation, type: string }
+              - { name: title, label: Résultat, type: text }
+              - { name: verbs, label: Verbes mobilisés, type: select, options: { multiple: true, values: [Comprendre, Prédire, Recommander, Agir] } }
+              - { name: href, label: Lien, type: string }
+
+      - name: engagements
+        label: "08 · Nos engagements"
+        type: file
+        path: src/content/accueil/engagements.json
+        fields:
+          - { name: cardChip, label: Encart, pastille, type: string }
+          - { name: cardQuote, label: Encart, citation, type: text }
+          - { name: cardLink, label: Encart, lien, component: lien }
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: title, label: Titre, type: text }
+          - { name: titleMuted, label: Titre, suite en gris, type: text }
+          - name: items
+            label: Engagements
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Engagement, type: string }
+              - { name: text, label: Texte, type: text }
+              - { name: image, label: Visuel affiché quand l'engagement est ouvert, type: image }
+              - { name: imageAlt, label: Texte alternatif, type: string }
           - { name: button, label: Bouton, component: lien }
 
-  - name: contact
-    label: "Accueil · 10 Parler à un expert"
-    type: file
-    path: src/content/accueil/contact.json
-    fields:
-      - { name: eyebrow, label: Sur-titre, type: string }
-      - { name: title, label: Titre, type: string }
-      - { name: chipsLabel, label: Intitulé du sélecteur, type: string }
-      - { name: portraitAlt, label: Texte alternatif du portrait, type: string }
-      - { name: text, label: Texte de la carte, type: text }
-      - { name: button, label: Bouton, component: lien }
+      - name: insights
+        label: "09 · Derniers insights"
+        type: file
+        path: src/content/accueil/insights.json
+        fields:
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: title, label: Titre, type: text }
+          - { name: titleMuted, label: Titre, suite en gris, type: text }
+          - { name: cursorLabel, label: Texte du curseur au survol, type: string }
+          - name: items
+            label: Articles
+            type: object
+            list: true
+            fields:
+              - { name: date, label: Date affichée, type: string }
+              - { name: theme, label: Thème, type: string }
+              - { name: title, label: Titre, type: text }
+              - { name: image, label: Vignette au survol, type: image }
+              - { name: imageAlt, label: Texte alternatif, type: string }
+              - { name: href, label: Lien, type: string }
+          - name: brief
+            label: Briefing
+            type: object
+            fields:
+              - { name: label, label: Intitulé, type: string }
+              - { name: text, label: Texte, type: string }
+              - { name: button, label: Bouton, component: lien }
+
+      - name: contact
+        label: "10 · Parler à un expert"
+        type: file
+        path: src/content/accueil/contact.json
+        fields:
+          - { name: eyebrow, label: Sur-titre, type: string }
+          - { name: title, label: Titre, type: string }
+          - { name: chipsLabel, label: Intitulé du sélecteur, type: string }
+          - { name: portraitAlt, label: Texte alternatif du portrait, type: string }
+          - { name: text, label: Texte de la carte, type: text }
+          - { name: button, label: Bouton, component: lien }
