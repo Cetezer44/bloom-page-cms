@@ -1,0 +1,22 @@
+{
+  "eyebrow": "Le marché bascule",
+  "title": "Ce qui était un sujet de veille devient un poste budgétaire.",
+  "note": "Trois prévisions du cabinet Gartner.",
+  "forecasts": [
+    {
+      "year": "2028",
+      "text": "10 % des budgets marketing et cybersécurité seront consacrés à la lutte contre la désinformation.",
+      "source": "Gartner, octobre 2025"
+    },
+    {
+      "year": "2029",
+      "text": "45 % des directeurs de la communication auront adopté la narrative intelligence.",
+      "source": "Gartner, juin 2026"
+    },
+    {
+      "year": "2030",
+      "text": "Une entreprise sur deux sera équipée, contre moins de 5 % en 2024.",
+      "source": "Gartner, avril 2025"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+---
+import { resolveImage } from '../lib/img';
+interface Props { src?: string | null; alt?: string; class?: string; widths?: number[]; sizes?: string; eager?: boolean; [key: string]: any }
+const { src, alt = '', class: cls, widths, sizes = '100vw', eager = false, ...rest } = Astro.props;
+const r = await resolveImage(src, widths);
+---
+{r && <img src={r.src} srcset={r.srcset} sizes={r.srcset ? sizes : undefined} alt={alt} loading={eager ? 'eager' : 'lazy'} class={cls} {...rest} />}

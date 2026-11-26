@@ -1,0 +1,33 @@
+{
+  "eyebrow": "Voir la plateforme",
+  "title": "La plateforme en 80 secondes.",
+  "titleMuted": "Suivez un récit hostile, du premier signal à la réponse.",
+  "ariaLabel": "Lire la démo, 1 minute 20",
+  "image": "/src/assets/images/bloom-117-aigrette-lagune.png",
+  "imageAlt": "Aperçu de la démo de la plateforme",
+  "pill": "Démo sur données fictives",
+  "duration": "1 min 20",
+  "chapters": [
+    {
+      "time": "0:00",
+      "label": "Comprendre"
+    },
+    {
+      "time": "0:22",
+      "label": "Prédire"
+    },
+    {
+      "time": "0:45",
+      "label": "Recommander"
+    },
+    {
+      "time": "1:05",
+      "label": "Agir"
+    }
+  ],
+  "cta": {
+    "label": "Demander une démo",
+    "href": "#contact"
+  },
+  "text": "Cartographie des communautés, alerte précoce, options de réponse hiérarchisées : la chaîne complète, commentée par un analyste Bloom."
+}

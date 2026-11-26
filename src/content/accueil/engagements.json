@@ -1,0 +1,41 @@
+{
+  "cardChip": "Science & souveraineté",
+  "cardQuote": "L’IA travaille à l’échelle.\nL’expertise humaine juge.",
+  "cardLink": {
+    "label": "La science Bloom",
+    "href": "#"
+  },
+  "eyebrow": "Nos engagements",
+  "title": "Ce que nous garantissons,",
+  "titleMuted": "et ce que nous refusons de faire.",
+  "button": {
+    "label": "Centre de confiance",
+    "href": "#"
+  },
+  "items": [
+    {
+      "title": "Souveraineté",
+      "text": "Conçue et hébergée en France chez Outscale. Actionnariat français, modèles d’IA européens.",
+      "image": "/src/assets/images/bloom-159-iris-bleu-lagune.png",
+      "imageAlt": "Floraison sarcelle, visualisation abstraite"
+    },
+    {
+      "title": "Éthique",
+      "text": "L’IA travaille à l’échelle, un analyste Bloom valide chaque étape. Nous disons ce que la plateforme fait, et ce qu’elle ne fait pas.",
+      "image": "/src/assets/images/bloom-159-iris-bleu-lagune.png",
+      "imageAlt": ""
+    },
+    {
+      "title": "Données",
+      "text": "Un cadre conforme au RGPD et à l’AI Act. Le détail de nos engagements est publié dans le centre de confiance.",
+      "image": "/src/assets/images/bloom-159-iris-bleu-lagune.png",
+      "imageAlt": ""
+    },
+    {
+      "title": "Sécurité",
+      "text": "Un hébergement en France et des mesures de sécurité documentées dans le centre de confiance.",
+      "image": "/src/assets/images/bloom-159-iris-bleu-lagune.png",
+      "imageAlt": ""
+    }
+  ]
+}

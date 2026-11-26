@@ -1,0 +1,160 @@
+{
+  "seo": {
+    "title": "Bloom : IA souveraine pour l'intégrité de l'information",
+    "description": "Bloom comprend les dynamiques narratives, prédit les crises, recommande la réponse et agit. Une IA conçue et hébergée en France."
+  },
+  "nav": {
+    "logoLabel": "Bloom, accueil",
+    "links": [
+      {
+        "label": "Plateforme",
+        "href": "#plateforme"
+      },
+      {
+        "label": "Solutions",
+        "href": "#solutions"
+      },
+      {
+        "label": "Science",
+        "href": "#science"
+      },
+      {
+        "label": "Souveraineté & confiance",
+        "href": "#science"
+      },
+      {
+        "label": "Ressources",
+        "href": "#ressources"
+      },
+      {
+        "label": "Entreprise",
+        "href": "#contact"
+      }
+    ],
+    "client": {
+      "label": "Accès client",
+      "href": "#"
+    },
+    "cta": {
+      "label": "Parler à un expert",
+      "href": "#contact"
+    },
+    "lang": {
+      "label": "FR",
+      "href": "#"
+    }
+  },
+  "footer": {
+    "tagline": "Detect the dynamics.\nProtect the narratives.",
+    "columns": [
+      {
+        "title": "Plateforme",
+        "links": [
+          {
+            "label": "Comprendre",
+            "href": "#plateforme"
+          },
+          {
+            "label": "Prédire",
+            "href": "#plateforme"
+          },
+          {
+            "label": "Recommander",
+            "href": "#plateforme"
+          },
+          {
+            "label": "Agir",
+            "href": "#plateforme"
+          }
+        ]
+      },
+      {
+        "title": "Solutions",
+        "links": [
+          {
+            "label": "Par secteur",
+            "href": "#solutions"
+          },
+          {
+            "label": "Par rôle",
+            "href": "#solutions"
+          },
+          {
+            "label": "Par enjeu",
+            "href": "#solutions"
+          },
+          {
+            "label": "Cas clients",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "Bloom",
+        "links": [
+          {
+            "label": "Science",
+            "href": "#science"
+          },
+          {
+            "label": "Souveraineté & confiance",
+            "href": "#science"
+          },
+          {
+            "label": "Ressources",
+            "href": "#ressources"
+          },
+          {
+            "label": "Entreprise",
+            "href": "#"
+          },
+          {
+            "label": "Contact",
+            "href": "#contact"
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 - Bloom",
+    "legal": [
+      {
+        "label": "Mentions légales",
+        "href": "#"
+      },
+      {
+        "label": "Politique de confidentialité",
+        "href": "#"
+      },
+      {
+        "label": "Cookies",
+        "href": "#"
+      },
+      {
+        "label": "Accessibilité",
+        "href": "#"
+      },
+      {
+        "label": "Plan du site",
+        "href": "#"
+      }
+    ],
+    "social": [
+      {
+        "label": "LinkedIn",
+        "href": "#"
+      },
+      {
+        "label": "X",
+        "href": "#"
+      },
+      {
+        "label": "YouTube",
+        "href": "#"
+      }
+    ],
+    "lang": {
+      "label": "FR / EN",
+      "href": "#"
+    }
+  }
+}

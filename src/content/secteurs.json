@@ -1,0 +1,82 @@
+{
+  "sectors": [
+    {
+      "title": "Entreprises & dirigeants",
+      "text": "Protéger la réputation du groupe et de ses dirigeants, anticiper les crises, sécuriser une opération.",
+      "image": "/src/assets/images/bloom-136-regard-braise.png",
+      "imageAlt": "Regard, visualisation abstraite",
+      "href": "#contact",
+      "initials": "EZ",
+      "avatar": "/src/assets/images/eve-zuckerman.png",
+      "avatarAlt": "Portrait d’Eve Zuckerman",
+      "roleLabel": "Votre interlocutrice",
+      "expert": "Eve Zuckerman",
+      "portrait": "/src/assets/images/eve-zuckerman.png"
+    },
+    {
+      "title": "Marques & grande consommation",
+      "text": "Détecter boycotts, rumeurs produit, campagnes inauthentiques et usurpations.",
+      "image": "/src/assets/images/bloom-134-iris-gris-aurore.png",
+      "imageAlt": "Iris, visualisation abstraite",
+      "href": "#contact",
+      "initials": "AD",
+      "avatar": "/src/assets/images/aurelie-david.webp",
+      "avatarAlt": "Portrait d’Aurélie David",
+      "roleLabel": "Votre interlocutrice",
+      "expert": "Aurélie David",
+      "portrait": "/src/assets/images/aurelie-david.webp"
+    },
+    {
+      "title": "Défense & sécurité",
+      "text": "Lutte informationnelle, OSINT, détection des opérations adverses, contre-influence.",
+      "image": "/src/assets/images/bloom-177-terre-amerique-lagune.png",
+      "imageAlt": "La Terre vue de l’espace, visualisation abstraite",
+      "href": "#contact",
+      "initials": "JF",
+      "avatar": "/src/assets/images/julien-feurtey.png",
+      "avatarAlt": "Portrait de Julien Feurtey",
+      "roleLabel": "Votre interlocuteur",
+      "expert": "Julien Feurtey",
+      "portrait": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&crop=faces&w=640&h=800&q=80"
+    },
+    {
+      "title": "Affaires publiques & secteur public",
+      "text": "Communication de l’État, ministères, collectivités, élections, santé publique et crises civiles.",
+      "image": "/src/assets/images/bloom-146-deux-ombres-aurore.png",
+      "imageAlt": "Deux ombres, visualisation abstraite",
+      "href": "#contact",
+      "initials": "B",
+      "avatar": "",
+      "avatarAlt": "",
+      "roleLabel": "Votre interlocuteur",
+      "expert": "Un expert Bloom",
+      "portrait": "https://images.unsplash.com/photo-1581065178047-8ee15951ede6?auto=format&fit=crop&crop=faces&w=640&h=800&q=80"
+    },
+    {
+      "title": "Diplomatie & institutions",
+      "text": "Ingérences étrangères, image d’un pays, suivi des zones de crise.",
+      "image": "/src/assets/images/bloom-156-oreille-lagune.png",
+      "imageAlt": "Oreille, visualisation abstraite",
+      "href": "#contact",
+      "initials": "B",
+      "avatar": "",
+      "avatarAlt": "",
+      "roleLabel": "Votre interlocuteur",
+      "expert": "Un expert Bloom",
+      "portrait": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&crop=faces&w=640&h=800&q=80"
+    },
+    {
+      "title": "Agences & conseil",
+      "text": "Intégrer Bloom dans vos offres : agences de communication, cabinets de conseil et intégrateurs.",
+      "image": "/src/assets/images/bloom-111-fleur-cerisier-lagune.png",
+      "imageAlt": "Fleur de cerisier, visualisation abstraite",
+      "href": "#contact",
+      "initials": "B",
+      "avatar": "",
+      "avatarAlt": "",
+      "roleLabel": "Votre interlocuteur",
+      "expert": "Un expert Bloom",
+      "portrait": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&crop=faces&w=640&h=800&q=80"
+    }
+  ]
+}

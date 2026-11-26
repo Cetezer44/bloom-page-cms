@@ -1,0 +1,6 @@
+---
+// Texte court avec retours à la ligne : chaque saut de ligne du contenu devient un <br>.
+const { text = '' } = Astro.props;
+const lines = String(text).split('\n');
+---
+{lines.map((l, i) => <Fragment>{i > 0 && <br />}{l}</Fragment>)}

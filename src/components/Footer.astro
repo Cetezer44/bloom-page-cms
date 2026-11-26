@@ -1,0 +1,19 @@
+---
+import Lines from './Lines.astro';
+import g from '../content/global.json';
+const f = g.footer;
+---
+<footer class="h-foot">
+  <div class="h-wrap">
+    <div class="h-foot-grid">
+      <div><img src="/media/bloom-logo-blanc.svg" loading="lazy" alt="Bloom" class="h-logo-foot" /><div class="h-foot-tag"><Lines text={f.tagline} /></div></div>
+      {f.columns.map((c) => <div class="h-foot-col"><div class="h-k13">{c.title}</div>{c.links.map((l) => <a href={l.href} class="h-foot-link" data-ul>{l.label}</a>)}</div>)}
+    </div>
+    <div class="h-foot-bar">
+      <div>{f.copyright}</div>
+      <div class="h-foot-legal">{f.legal.map((l) => <a href={l.href} class="h-foot-s">{l.label}</a>)}</div>
+      <div class="h-foot-social">{f.social.map((l) => <a href={l.href} class="h-foot-s-w">{l.label}</a>)}<a href={f.lang.href} class="h-foot-s">{f.lang.label}</a></div>
+    </div>
+    <div class="h-foot-giant"><img src="/media/bloom-logo-geant.svg" loading="lazy" alt="" class="h-foot-giant-img" /></div>
+  </div>
+</footer>

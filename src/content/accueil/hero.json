@@ -1,0 +1,40 @@
+{
+  "eyebrow": "IA souveraine pour l’intégrité de l’information",
+  "titleLine1": "Detect the dynamics.",
+  "titleLine2": "Protect the narratives.",
+  "cta": {
+    "label": "Parler à un expert",
+    "href": "#contact"
+  },
+  "secondary": {
+    "label": "Découvrir la plateforme",
+    "href": "#plateforme"
+  },
+  "intro": "Bloom met une intelligence artificielle souveraine au service de l’intégrité de l’information. Nous comprenons les dynamiques narratives, prédisons les crises, recommandons la réponse et agissons.",
+  "image": "/src/assets/images/bloom-178-terre-inde-braise.png",
+  "imageAlt": "Floraison narrative, visualisation abstraite",
+  "annotations": [
+    "Récit émergent",
+    "Communauté amplificatrice",
+    "Signal faible"
+  ],
+  "note": "Visualisation · données fictives",
+  "sovereignty": [
+    {
+      "label": "Conception",
+      "value": "France"
+    },
+    {
+      "label": "Hébergement",
+      "value": "Outscale, en France"
+    },
+    {
+      "label": "Actionnariat",
+      "value": "Habert Dassault Finance,\nDassault Systèmes, Swisscom Ventures"
+    },
+    {
+      "label": "Modèles d’IA",
+      "value": "Européens"
+    }
+  ]
+}

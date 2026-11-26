@@ -1,0 +1,27 @@
+{
+  "eyebrow": "La plateforme",
+  "title": "Quatre verbes, une seule chaîne.",
+  "titleMuted": "De la donnée brute à la décision, l’IA travaille à l’échelle et un analyste valide.",
+  "linkHref": "#",
+  "illustration": "/src/assets/images/bloom-verbes-fleur-ascii.png",
+  "illustrationAlt": "Fleur en trame ASCII",
+  "pill": "Présentation sur rendez-vous",
+  "steps": [
+    {
+      "name": "Comprendre",
+      "text": "Voir qui parle, à qui, et avec quelle force."
+    },
+    {
+      "name": "Prédire",
+      "text": "Savoir avant que le récit ne déborde."
+    },
+    {
+      "name": "Recommander",
+      "text": "Passer de l’analyse à la décision."
+    },
+    {
+      "name": "Agir",
+      "text": "Des agents IA qui exécutent, sous contrôle humain."
+    }
+  ]
+}

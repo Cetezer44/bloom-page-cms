@@ -1,0 +1,43 @@
+{
+  "eyebrow": "Cas clients",
+  "title": "Des résultats, pas des logos.",
+  "titleMuted": "Chaque cas est anonymisé, puis relu par le client.",
+  "link": {
+    "label": "Tous les cas",
+    "href": "#"
+  },
+  "cases": [
+    {
+      "color": "indigo",
+      "pill": "Cas client anonymisé",
+      "org": "Un groupe du CAC 40",
+      "title": "30 heures d’avance sur le pic de la crise.",
+      "verbs": [
+        "Prédire",
+        "Recommander"
+      ],
+      "href": "#"
+    },
+    {
+      "color": "apricot",
+      "pill": "Cas client anonymisé",
+      "org": "Un ministère européen",
+      "title": "20 comptes coordonnés identifiés en 5 jours.",
+      "verbs": [
+        "Comprendre"
+      ],
+      "href": "#"
+    },
+    {
+      "color": "white",
+      "pill": "Analyse publique",
+      "org": "Une campagne visant une marque",
+      "title": "80 % du volume porté par 18 comptes.",
+      "verbs": [
+        "Comprendre",
+        "Prédire"
+      ],
+      "href": "#"
+    }
+  ]
+}

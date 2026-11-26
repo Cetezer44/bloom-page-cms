@@ -1,0 +1,5 @@
+---
+// Annotation flottante posée sur un visuel.
+const { class: cls, label } = Astro.props;
+---
+<div class={cls} data-anno><div class="h-anno"><div class="h-mark"><div class="h-mark-v"></div><div class="h-mark-h"></div></div><div class="h-tag">{label}</div></div></div>

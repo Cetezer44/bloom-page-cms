@@ -1,0 +1,23 @@
+---
+import d from '../content/accueil/contact.json';
+import s from '../content/secteurs.json';
+import Guides from './Guides.astro';
+import { resolveImage } from '../lib/img';
+// Une puce par secteur (src/content/secteurs.json) ; le portrait affiché suit la puce choisie.
+const photos = await Promise.all(s.sectors.map((c) => resolveImage(c.portrait, [640])));
+const first = s.sectors[0];
+---
+<section id="contact" class="h-cta">
+  <Guides dark />
+  <div class="h-wrap" data-picker>
+    <div class="h-eyebrow0" data-rv><img src="/icons/forme-anneaux-blanc.svg" loading="lazy" alt="" class="h-ico14" /><div>{d.eyebrow}</div></div>
+    <h2 class="h-cta-title"><span class="h-line"><span class="h-line-in" data-line>{d.title}</span></span></h2>
+    <div class="h-cta-grid">
+      <div data-rv><div class="h-k14">{d.chipsLabel}</div><div class="h-chips">{s.sectors.map((c, i) => <div class={i === 0 ? 'h-chip-on' : 'h-chip'} data-k={c.roleLabel} data-name={c.expert} data-chip tabindex="0" role="button" data-photo={i === 0 ? undefined : photos[i]?.src}>{c.title}</div>)}</div></div>
+      <div class="h-xcard" data-rv>
+        <div class="h-xportrait">{photos[0] && <img src={photos[0].src} loading="lazy" alt={d.portraitAlt} class="h-cover" data-xphoto />}<div class="h-xtag"></div></div>
+        <div class="h-xbody" data-xbody><div class="h-k13" data-xk>{first.roleLabel}</div><div class="h-xname" data-xname>{first.expert}</div><div class="h-xrole" data-xrole>{first.title}</div><p class="h-xtext">{d.text}</p><div class="h-mt-auto"><a href={d.button.href} class="h-btn-apricot w-inline-block" data-btn><div>{d.button.label}</div><img src="/icons/ico-fleche-nuit.svg" loading="lazy" alt="" class="h-ico16" /></a></div></div>
+      </div>
+    </div>
+  </div>
+</section>

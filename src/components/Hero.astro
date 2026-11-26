@@ -1,0 +1,26 @@
+---
+import Lines from './Lines.astro';
+import d from '../content/accueil/hero.json';
+import Guides from './Guides.astro';
+import Mark from './Mark.astro';
+import Anno from './Anno.astro';
+import Pic from './Pic.astro';
+---
+<section class="h-hero">
+  <Guides />
+  <div class="h-wrap">
+    <div class="h-hero-eyebrow">{d.eyebrow}</div>
+    <h1 class="h-hero-title"><span class="h-line"><span class="h-line-in">{d.titleLine1}</span></span><span class="h-line"><span class="h-line-in"><span class="h-mute-sarcelle">{d.titleLine2}</span></span></span></h1>
+    <div class="h-hero-row">
+      <div class="h-hero-cta"><a href={d.cta.href} class="h-btn w-inline-block" data-btn><div>{d.cta.label}</div><img src="/icons/ico-fleche-blanc.svg" loading="lazy" alt="" class="h-ico16" /></a><a href={d.secondary.href} class="h-btn-line">{d.secondary.label}</a></div>
+      <p class="h-hero-intro">{d.intro}</p>
+    </div>
+    <div class="h-hero-visual">
+      <Pic src={d.image} alt={d.imageAlt} class="h-hero-img" eager widths={[800, 1080, 1600, 2000]} sizes="(max-width: 1440px) 92vw, 1400px" />
+      <Mark class="h-mk-tl" /><Mark class="h-mk-tr" /><Mark class="h-mk-bl" /><Mark class="h-mk-br" />
+      {d.annotations.map((a, i) => <Anno class={`h-anno-${i + 1}`} label={a} />)}
+      <div class="h-hero-note">{d.note}</div>
+    </div>
+    <div class="h-sov">{d.sovereignty.map((s) => <div class="h-sov-item"><div class="h-sov-k">{s.label}</div><div class="h-sov-v"><Lines text={s.value} /></div></div>)}</div>
+  </div>
+</section>

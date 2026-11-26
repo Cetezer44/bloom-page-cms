@@ -1,0 +1,11 @@
+---
+import g from '../content/global.json';
+const n = g.nav;
+---
+<header class="h-nav-wrap" data-nav>
+  <nav class="h-nav" aria-label="Navigation principale">
+    <a href="/" aria-label={n.logoLabel} aria-current="page" class="h-nav-logo w-inline-block w--current"><img src="/media/logo_gradient.svg" loading="lazy" alt="Bloom" class="h-logo" /></a>
+    <div class="h-nav-links">{n.links.map((l) => <a href={l.href} class="h-nav-link">{l.label}</a>)}</div>
+    <div class="h-nav-actions"><a href={n.client.href} class="h-nav-client">{n.client.label}</a><a href={n.cta.href} class="h-btn-sm">{n.cta.label}</a><a href={n.lang.href} class="h-nav-link">{n.lang.label}</a></div>
+  </nav>
+</header>

@@ -1,0 +1,40 @@
+{
+  "eyebrow": "Derniers insights",
+  "title": "Lire l’information autrement.",
+  "titleMuted": "Analyses, rapports et un briefing mensuel.",
+  "cursorLabel": "Lire",
+  "items": [
+    {
+      "date": "12 nov. 2026",
+      "theme": "Marques et réputation",
+      "title": "Comment une rumeur produit franchit trois communautés en quarante-huit heures",
+      "image": "/src/assets/images/bloom-121-brosses-bleues-braise.png",
+      "imageAlt": "Fleurs en brosse, visualisation abstraite",
+      "href": "#"
+    },
+    {
+      "date": "4 nov. 2026",
+      "theme": "Ingérences étrangères",
+      "title": "FIMI : ce que le nouveau cadre européen change pour les entreprises",
+      "image": "/src/assets/images/bloom-122-brosses-bleues-aurore.png",
+      "imageAlt": "Fleurs en brosse, visualisation abstraite",
+      "href": "#"
+    },
+    {
+      "date": "27 oct. 2026",
+      "theme": "IA et deepfakes",
+      "title": "Deepfakes de dirigeants : anatomie d’une usurpation",
+      "image": "/src/assets/images/bloom-123-brosses-bleues-lagune.png",
+      "imageAlt": "Fleurs en brosse, visualisation abstraite",
+      "href": "#"
+    }
+  ],
+  "brief": {
+    "label": "Le briefing Bloom",
+    "text": "Une fois par mois, en français et en anglais.",
+    "button": {
+      "label": "S’abonner",
+      "href": "#contact"
+    }
+  }
+}

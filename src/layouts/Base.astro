@@ -1,0 +1,35 @@
+---
+import '../styles/webflow.css';
+import '../styles/custom.css';
+import scale from '../scripts/scale.js?raw';
+import g from '../content/global.json';
+const { title = g.seo.title, description = g.seo.description } = Astro.props;
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href="/fonts/GeneralSans-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/GeneralSans-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <script is:inline>document.documentElement.classList.add('w-mod-js');</script>
+    <script is:inline src="/js/loader.js"></script>
+    <script is:inline set:html={scale} />
+    <script is:inline src="/js/bloom-ascii.js"></script>
+    <script is:inline src="/js/accueil-head.js"></script>
+  </head>
+  <body>
+    <slot />
+    <script is:inline src="/js/accueil.js"></script>
+    <script is:inline src="/js/portraits.js"></script>
+    <script>
+      import '../scripts/animations.js';
+    </script>
+  </body>
+</html>

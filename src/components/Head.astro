@@ -1,0 +1,6 @@
+---
+// En-tête de section : sur-titre avec forme + titre en deux tons.
+interface Props { icon: string; eyebrow: string; title: string; muted?: string; dark?: boolean }
+const { icon, eyebrow, title, muted, dark = false } = Astro.props;
+---
+<div class="h-head"><div class="h-eyebrow" data-rv><img src={`/icons/${icon}.svg`} loading="lazy" alt="" class="h-ico14" /><div>{eyebrow}</div></div><h2 class="h-h2" data-rv>{title}{muted && ' '}{muted && <span class={dark ? 'h-mute-d' : 'h-mute'}>{muted}</span>}</h2></div>

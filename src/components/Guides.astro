@@ -1,0 +1,6 @@
+---
+// Filets verticaux de la grille (4 colonnes). dark = version pour fonds sombres.
+const { dark = false } = Astro.props;
+const c = dark ? 'h-guide-d' : 'h-guide';
+---
+<div class="h-guides"><div class={c}></div><div class={c}></div><div class={c}></div><div class={c + '-last'}></div></div>

@@ -1,0 +1,33 @@
+{
+  "eyebrow": "Le constat",
+  "title": "La désinformation n’est plus une affaire d’image.",
+  "titleMuted": "C’est un risque d’entreprise, mesuré, qui pèse sur chaque décision.",
+  "annotation": "Communauté amplificatrice",
+  "link": {
+    "label": "Lire nos analyses",
+    "href": "#ressources"
+  },
+  "stats": [
+    {
+      "value": "417 Md$",
+      "text": "Coût mondial de la désinformation en 2024.",
+      "source": "Sopra Steria, avril 2026",
+      "image": "/src/assets/images/bloom-101-corail-aurore.png",
+      "imageAlt": "Floraison claire, visualisation abstraite"
+    },
+    {
+      "value": "Risque n° 2",
+      "text": "Le plus grave à l’échelle mondiale, à horizon deux ans.",
+      "source": "WEF, Global Risks Report 2026",
+      "image": "/src/assets/images/bloom-152-silhouettes-aurore.png",
+      "imageAlt": "Coureur en plein saut, visualisation abstraite"
+    },
+    {
+      "value": "+ de 30 Md$",
+      "text": "Dépenses des entreprises contre la désinformation d’ici 2028.",
+      "source": "Gartner, octobre 2025",
+      "image": "/src/assets/images/bloom-125-brosses-rouges-aurore.png",
+      "imageAlt": "Ciel et nuages, visualisation abstraite"
+    }
+  ]
+}
