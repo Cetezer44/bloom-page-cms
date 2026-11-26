@@ -36,4 +36,9 @@ Dans les champs sur plusieurs lignes, un retour à la ligne du contenu devient u
 
 - La page est servie à la racine (`/`) et non sous `/accueil`.
 - Les images sont servies en WebP redimensionné au lieu des PNG d'origine.
+- Les chemins des fichiers passent par `src/lib/url.ts` pour fonctionner aussi dans un sous-dossier (GitHub Pages).
 - Aucune ressource n'est chargée depuis Webflow. Seuls les portraits provisoires des secteurs 03 à 06 pointent encore vers Unsplash (`src/content/secteurs.json`, champ `portrait`).
+
+## Preview sur GitHub Pages
+
+`.github/workflows/pages.yml` reconstruit et publie le site à chaque commit sur `main`, donc aussi après chaque modification dans Pages CMS. À activer une fois dans GitHub : Settings > Pages > Source : « GitHub Actions ». Adresse : https://cetezer44.github.io/bloom-page-cms/

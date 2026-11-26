@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import d from '../content/accueil/demo.json';
 import Guides from './Guides.astro';
 import Head from './Head.astro';
@@ -10,14 +11,14 @@ import Pic from './Pic.astro';
     <Head icon="forme-rectangle-nuit" eyebrow={d.eyebrow} title={d.title} muted={d.titleMuted} />
     <div class="h-player" aria-label={d.ariaLabel} tabindex="0" role="button" data-player data-rv>
       <Pic src={d.image} alt={d.imageAlt} class="h-cover" widths={[800, 1080, 1600]} sizes="(max-width: 1440px) 92vw, 1400px" />
-      <img src="/media/bloom-graphe-propagation.svg" loading="lazy" alt="" class="h-cover" />
+      <img src={u('/media/bloom-graphe-propagation.svg')} loading="lazy" alt="" class="h-cover" />
       <div class="h-play-ring"></div>
-      <div class="h-play"><img src="/icons/ico-lecture.svg" loading="lazy" alt="" class="h-play-ico" /></div>
+      <div class="h-play"><img src={u('/icons/ico-lecture.svg')} loading="lazy" alt="" class="h-play-ico" /></div>
       <div class="h-player-pill"><div class="h-dot"></div><div>{d.pill}</div></div>
       <div class="h-player-time">{d.duration}</div>
       <div class="h-track"><div class="h-track-fill" data-chap-fill></div></div>
       <div class="h-chapters">{d.chapters.map((c) => <div class="h-chap" data-chap><div class="h-chap-label"><div class="h-chap-time">{c.time}</div><div>{c.label}</div></div><div class="h-chap-tick"></div></div>)}</div>
     </div>
-    <div class="h-demo-foot"><div data-rv><a href={d.cta.href} class="h-btn w-inline-block" data-btn><div>{d.cta.label}</div><img src="/icons/ico-fleche-blanc.svg" loading="lazy" alt="" class="h-ico16" /></a></div><p class="h-demo-text" data-rv>{d.text}</p></div>
+    <div class="h-demo-foot"><div data-rv><a href={d.cta.href} class="h-btn w-inline-block" data-btn><div>{d.cta.label}</div><img src={u('/icons/ico-fleche-blanc.svg')} loading="lazy" alt="" class="h-ico16" /></a></div><p class="h-demo-text" data-rv>{d.text}</p></div>
   </div>
 </section>

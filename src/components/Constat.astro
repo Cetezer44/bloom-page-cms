@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import d from '../content/accueil/constat.json';
 import Guides from './Guides.astro';
 import Mark from './Mark.astro';
@@ -17,7 +18,7 @@ const tiles = ['h-stat-lilas', 'h-stat-white', 'h-stat-peche'];
       <div class="h-constat-visual" data-rv>
         {d.stats.map((s, i) => <Pic src={s.image} alt={s.imageAlt} class={i === 0 ? 'h-cover' : 'h-cimg'} data-cimg="" sizes="(max-width: 991px) 92vw, 76vw" widths={[800, 1080, 1600]} />)}
         <Anno class="h-anno-4" label={d.annotation} />
-        <div class="h-constat-link"><a href={d.link.href} class="h-btn-white w-inline-block" data-btn><div>{d.link.label}</div><img src="/icons/ico-fleche-nuit.svg" loading="lazy" alt="" class="h-ico16" /></a></div>
+        <div class="h-constat-link"><a href={d.link.href} class="h-btn-white w-inline-block" data-btn><div>{d.link.label}</div><img src={u('/icons/ico-fleche-nuit.svg')} loading="lazy" alt="" class="h-ico16" /></a></div>
       </div>
       <div class="h-constat-stats">{d.stats.map((s, i) => <div class={tiles[i % 3]} data-rv data-cstat><div class="h-stat-n">{s.value}</div><div class="h-stat-t">{s.text}</div><div class="h-src">{s.source}</div></div>)}</div>
     </div>

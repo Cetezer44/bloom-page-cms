@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import d from '../content/accueil/plateforme.json';
 import Guides from './Guides.astro';
 import Mark from './Mark.astro';
@@ -19,11 +20,11 @@ const last = d.steps.length - 1;
             <div class="h-panel-count" data-pin-count>01 / 04</div>
             {d.steps.map((s) => <div class="h-step" data-step><div class="h-step-title">{s.name}.</div><div class="h-step-text">{s.text}</div></div>)}
             <div class="h-progress">{d.steps.map(() => <div class="h-prog-seg" data-pin-seg></div>)}</div>
-            <a href={d.linkHref} class="h-panel-link w-inline-block" data-btn><div data-pin-link>Découvrir {d.steps[0].name}</div><img src="/icons/ico-fleche-blanc.svg" loading="lazy" alt="" class="h-ico16" /></a>
+            <a href={d.linkHref} class="h-panel-link w-inline-block" data-btn><div data-pin-link>Découvrir {d.steps[0].name}</div><img src={u('/icons/ico-fleche-blanc.svg')} loading="lazy" alt="" class="h-ico16" /></a>
           </div>
-          <div class="h-illus"><img src="/media/bloom-trame-points.svg" loading="lazy" alt="" class="h-cover" /><div class="h-illus-crop"><Pic src={d.illustration} alt={d.illustrationAlt} class="h-illus-img" sizes="(max-width: 991px) 92vw, 50vw" /></div></div>
+          <div class="h-illus"><img src={u('/media/bloom-trame-points.svg')} loading="lazy" alt="" class="h-cover" /><div class="h-illus-crop"><Pic src={d.illustration} alt={d.illustrationAlt} class="h-illus-img" sizes="(max-width: 991px) 92vw, 50vw" /></div></div>
         </div>
-        <div class="h-tabs4">{d.steps.map((s, i) => <div class={i === 0 ? 'h-tab4' : 'h-tab4-pad'} data-pin-tab><div class="h-tab4-bar" data-pin-bar></div><div class="h-tab4-head"><img src={`/icons/forme-${shapes[i % 4]}-blanc.svg`} loading="lazy" alt="" class="h-ico14" /><div>{s.name}</div></div><div class="h-tab4-text">{s.text}</div>{i === last && d.pill && <div class="h-pill-w">{d.pill}</div>}</div>)}</div>
+        <div class="h-tabs4">{d.steps.map((s, i) => <div class={i === 0 ? 'h-tab4' : 'h-tab4-pad'} data-pin-tab><div class="h-tab4-bar" data-pin-bar></div><div class="h-tab4-head"><img src={u(`/icons/forme-${shapes[i % 4]}-blanc.svg`)} loading="lazy" alt="" class="h-ico14" /><div>{s.name}</div></div><div class="h-tab4-text">{s.text}</div>{i === last && d.pill && <div class="h-pill-w">{d.pill}</div>}</div>)}</div>
       </div>
     </div>
   </div>

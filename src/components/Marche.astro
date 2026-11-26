@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import d from '../content/accueil/marche.json';
 import Guides from './Guides.astro';
 ---
@@ -6,7 +7,7 @@ import Guides from './Guides.astro';
   <Guides />
   <div class="h-wrap">
     <div class="h-grid2">
-      <div><div class="h-eyebrow0" data-rv><img src="/icons/forme-rectangle-nuit.svg" loading="lazy" alt="" class="h-ico14" /><div>{d.eyebrow}</div></div><h2 class="h-h3" data-rv>{d.title}</h2><div class="h-market-note" data-rv>{d.note}</div></div>
+      <div><div class="h-eyebrow0" data-rv><img src={u('/icons/forme-rectangle-nuit.svg')} loading="lazy" alt="" class="h-ico14" /><div>{d.eyebrow}</div></div><h2 class="h-h3" data-rv>{d.title}</h2><div class="h-market-note" data-rv>{d.note}</div></div>
       <div class="h-forecasts">{d.forecasts.map((f) => <div class="h-forecast" data-rv><div class="h-year">{f.year}</div><div class="h-forecast-body"><p class="h-forecast-t">{f.text}</p><div class="h-k12">{f.source}</div></div></div>)}</div>
     </div>
   </div>

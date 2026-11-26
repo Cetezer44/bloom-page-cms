@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import d from '../content/accueil/insights.json';
 import Guides from './Guides.astro';
 import Head from './Head.astro';
@@ -8,8 +9,8 @@ import Pic from './Pic.astro';
   <Guides />
   <div class="h-wrap">
     <Head icon="forme-rectangle-nuit" eyebrow={d.eyebrow} title={d.title} muted={d.titleMuted} />
-    <div class="h-list" data-list>{d.items.map((it) => <a href={it.href} class="h-row w-inline-block" data-rv><div class="h-row-thumb"><Pic src={it.image} alt={it.imageAlt} class="h-cover" widths={[400, 800]} sizes="320px" /></div><div class="h-row-date">{it.date}</div><div class="h-row-theme"><div class="h-pill">{it.theme}</div></div><div class="h-row-main"><h3 class="h-row-title">{it.title}</h3><div class="h-mt10"><img src="/icons/ico-fleche-nuit.svg" loading="lazy" alt="" class="h-ico16" /></div></div></a>)}</div>
-    <div class="h-brief" data-rv><div><div class="h-k13">{d.brief.label}</div><div class="h-brief-t">{d.brief.text}</div></div><div class="h-brief-form" data-brief><a href={d.brief.button.href} class="h-btn-apricot w-inline-block" data-btn><div>{d.brief.button.label}</div><img src="/icons/ico-fleche-nuit.svg" loading="lazy" alt="" class="h-ico16" /></a></div></div>
+    <div class="h-list" data-list>{d.items.map((it) => <a href={it.href} class="h-row w-inline-block" data-rv><div class="h-row-thumb"><Pic src={it.image} alt={it.imageAlt} class="h-cover" widths={[400, 800]} sizes="320px" /></div><div class="h-row-date">{it.date}</div><div class="h-row-theme"><div class="h-pill">{it.theme}</div></div><div class="h-row-main"><h3 class="h-row-title">{it.title}</h3><div class="h-mt10"><img src={u('/icons/ico-fleche-nuit.svg')} loading="lazy" alt="" class="h-ico16" /></div></div></a>)}</div>
+    <div class="h-brief" data-rv><div><div class="h-k13">{d.brief.label}</div><div class="h-brief-t">{d.brief.text}</div></div><div class="h-brief-form" data-brief><a href={d.brief.button.href} class="h-btn-apricot w-inline-block" data-btn><div>{d.brief.button.label}</div><img src={u('/icons/ico-fleche-nuit.svg')} loading="lazy" alt="" class="h-ico16" /></a></div></div>
   </div>
   <div class="h-cursor" aria-hidden="true" data-cursor>{d.cursorLabel}</div>
 </section>

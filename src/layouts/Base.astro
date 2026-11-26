@@ -1,4 +1,5 @@
 ---
+import { u, base } from '../lib/url';
 import '../styles/webflow.css';
 import '../styles/custom.css';
 import scale from '../scripts/scale.js?raw';
@@ -16,18 +17,18 @@ const { title = g.seo.title, description = g.seo.description } = Astro.props;
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="preload" href="/fonts/GeneralSans-Medium.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/GeneralSans-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <script is:inline>document.documentElement.classList.add('w-mod-js');</script>
-    <script is:inline src="/js/loader.js"></script>
+    <link rel="preload" href={u('/fonts/GeneralSans-Medium.woff2')} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={u('/fonts/GeneralSans-Regular.woff2')} as="font" type="font/woff2" crossorigin />
+    <script is:inline define:vars={{ base }}>window.BLOOM_BASE = base; document.documentElement.classList.add('w-mod-js');</script>
+    <script is:inline src={u('/js/loader.js')}></script>
     <script is:inline set:html={scale} />
-    <script is:inline src="/js/bloom-ascii.js"></script>
-    <script is:inline src="/js/accueil-head.js"></script>
+    <script is:inline src={u('/js/bloom-ascii.js')}></script>
+    <script is:inline src={u('/js/accueil-head.js')}></script>
   </head>
   <body>
     <slot />
-    <script is:inline src="/js/accueil.js"></script>
-    <script is:inline src="/js/portraits.js"></script>
+    <script is:inline src={u('/js/accueil.js')}></script>
+    <script is:inline src={u('/js/portraits.js')}></script>
     <script>
       import '../scripts/animations.js';
     </script>

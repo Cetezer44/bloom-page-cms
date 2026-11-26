@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import d from '../content/accueil/solutions.json';
 import s from '../content/secteurs.json';
 import Guides from './Guides.astro';
@@ -12,7 +13,7 @@ const two = (n: number) => String(n).padStart(2, '0');
     <Head icon="forme-cercle-nuit" eyebrow={d.eyebrow} title={d.title} muted={d.titleMuted} />
     <div class="h-bar" data-rv>
       <div class="h-segs" role="tablist">{d.tabs.map((t, i) => <div class={i === 0 ? 'h-seg-on' : 'h-seg'} data-seg tabindex="0" role="tab">{t}</div>)}</div>
-      <div class="h-ctrl"><div class="h-count" data-slider-count>01 / {two(s.sectors.length)}</div><div class="h-arrow" data-slider-prev aria-label="Précédent" tabindex="0" role="button"><img src="/icons/ico-fleche-precedent.svg" loading="lazy" alt="" class="h-ico16" /></div><div class="h-arrow-on" data-slider-next aria-label="Suivant" tabindex="0" role="button"><img src="/icons/ico-fleche-blanc.svg" loading="lazy" alt="" class="h-ico16" /></div></div>
+      <div class="h-ctrl"><div class="h-count" data-slider-count>01 / {two(s.sectors.length)}</div><div class="h-arrow" data-slider-prev aria-label="Précédent" tabindex="0" role="button"><img src={u('/icons/ico-fleche-precedent.svg')} loading="lazy" alt="" class="h-ico16" /></div><div class="h-arrow-on" data-slider-next aria-label="Suivant" tabindex="0" role="button"><img src={u('/icons/ico-fleche-blanc.svg')} loading="lazy" alt="" class="h-ico16" /></div></div>
     </div>
     <div class="h-slider" data-rv>
       <div class="h-track-x" data-slider-track>
@@ -20,7 +21,7 @@ const two = (n: number) => String(n).padStart(2, '0');
           <a href={c.href} class="h-card w-inline-block" data-card>
             <div class="h-card-visual"><Pic src={c.image} alt={c.imageAlt} class="h-cover" widths={[500, 800, 1080]} sizes="(max-width: 767px) 86vw, 440px" /><div class="h-card-tag"><div class="h-tag">Secteur {two(i + 1)}</div></div></div>
             <div class="h-card-body"><h3 class="h-card-title">{c.title}</h3><p class="h-card-text">{c.text}</p></div>
-            <div class="h-card-foot"><div class="h-avatar">{c.initials}{c.avatar && <Pic src={c.avatar} alt={c.avatarAlt} class="h-avatar-img" widths={[96, 192]} sizes="48px" />}</div><div class="h-expert"><div class="h-k12">{c.roleLabel}</div><div>{c.expert}</div></div><div class="h-arrow"><img src="/icons/ico-fleche-nuit.svg" loading="lazy" alt="" class="h-ico16" /></div></div>
+            <div class="h-card-foot"><div class="h-avatar">{c.initials}{c.avatar && <Pic src={c.avatar} alt={c.avatarAlt} class="h-avatar-img" widths={[96, 192]} sizes="48px" />}</div><div class="h-expert"><div class="h-k12">{c.roleLabel}</div><div>{c.expert}</div></div><div class="h-arrow"><img src={u('/icons/ico-fleche-nuit.svg')} loading="lazy" alt="" class="h-ico16" /></div></div>
           </a>
         ))}
       </div>

@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import d from '../content/accueil/cas-clients.json';
 import Guides from './Guides.astro';
 import Head from './Head.astro';
@@ -10,7 +11,7 @@ const shape: Record<string, string> = { Comprendre: 'losange', 'Prédire': 'rect
     <Head icon="forme-losange-nuit" eyebrow={d.eyebrow} title={d.title} muted={d.titleMuted} />
     <div class="h-bar-end" data-rv>
       <a href={d.link.href} class="h-link" data-ul>{d.link.label}</a>
-      <div class="h-ctrl"><div class="h-arrow" data-slider-prev aria-label="Précédent" tabindex="0" role="button"><img src="/icons/ico-fleche-precedent.svg" loading="lazy" alt="" class="h-ico16" /></div><div class="h-arrow-on" data-slider-next aria-label="Suivant" tabindex="0" role="button"><img src="/icons/ico-fleche-blanc.svg" loading="lazy" alt="" class="h-ico16" /></div></div>
+      <div class="h-ctrl"><div class="h-arrow" data-slider-prev aria-label="Précédent" tabindex="0" role="button"><img src={u('/icons/ico-fleche-precedent.svg')} loading="lazy" alt="" class="h-ico16" /></div><div class="h-arrow-on" data-slider-next aria-label="Suivant" tabindex="0" role="button"><img src={u('/icons/ico-fleche-blanc.svg')} loading="lazy" alt="" class="h-ico16" /></div></div>
     </div>
     <div class="h-slider-fit">
       <div class="h-track-x16" data-slider-track>
@@ -22,7 +23,7 @@ const shape: Record<string, string> = { Comprendre: 'losange', 'Prédire': 'rect
               <div class={w ? 'h-pill-w' : 'h-pill'}>{c.pill}</div>
               <div class="h-case-org">{c.org}</div>
               <div class="h-case-title">{c.title}</div>
-              <div class={w ? 'h-case-foot-w' : 'h-case-foot'}><div class="h-chips12">{c.verbs.map((v) => <div class="h-verb-chip"><img src={`/icons/forme12-${shape[v] ?? 'losange'}-${tone}.svg`} loading="lazy" alt="" class="h-ico12" /><div>{v}</div></div>)}</div><img src={`/icons/ico-fleche-${tone}.svg`} loading="lazy" alt="" class="h-ico16" /></div>
+              <div class={w ? 'h-case-foot-w' : 'h-case-foot'}><div class="h-chips12">{c.verbs.map((v) => <div class="h-verb-chip"><img src={u(`/icons/forme12-${shape[v] ?? 'losange'}-${tone}.svg`)} loading="lazy" alt="" class="h-ico12" /><div>{v}</div></div>)}</div><img src={u(`/icons/ico-fleche-${tone}.svg`)} loading="lazy" alt="" class="h-ico16" /></div>
             </a>
           );
         })}

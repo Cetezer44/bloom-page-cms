@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import Lines from './Lines.astro';
 import d from '../content/accueil/engagements.json';
 import Pic from './Pic.astro';
@@ -8,13 +9,13 @@ import Pic from './Pic.astro';
     <div class="h-trust-grid">
       <div class="h-trust-visual" data-rv>
         {d.items.map((it, i) => <Pic src={it.image} alt={it.imageAlt} class={i === 0 ? 'h-cover' : 'h-cimg'} data-timg={i} widths={[500, 800, 1080]} sizes="(max-width: 991px) 92vw, 46vw" />)}
-        <div class="h-trust-card"><div class="h-chip14"><img src="/icons/forme-losange-nuit.svg" loading="lazy" alt="" class="h-ico14" /><div>{d.cardChip}</div></div><div class="h-trust-quote"><Lines text={d.cardQuote} /></div><a href={d.cardLink.href} class="h-link-arrow w-inline-block" data-btn><div>{d.cardLink.label}</div><img src="/icons/ico-fleche-nuit.svg" loading="lazy" alt="" class="h-ico16" /></a></div>
+        <div class="h-trust-card"><div class="h-chip14"><img src={u('/icons/forme-losange-nuit.svg')} loading="lazy" alt="" class="h-ico14" /><div>{d.cardChip}</div></div><div class="h-trust-quote"><Lines text={d.cardQuote} /></div><a href={d.cardLink.href} class="h-link-arrow w-inline-block" data-btn><div>{d.cardLink.label}</div><img src={u('/icons/ico-fleche-nuit.svg')} loading="lazy" alt="" class="h-ico16" /></a></div>
       </div>
       <div class="h-trust-body">
-        <div class="h-eyebrow0" data-rv><img src="/icons/forme-cercle-nuit.svg" loading="lazy" alt="" class="h-ico14" /><div>{d.eyebrow}</div></div>
+        <div class="h-eyebrow0" data-rv><img src={u('/icons/forme-cercle-nuit.svg')} loading="lazy" alt="" class="h-ico14" /><div>{d.eyebrow}</div></div>
         <h2 class="h-h3" data-rv>{d.title}{d.titleMuted && ' '}{d.titleMuted && <span class="h-mute">{d.titleMuted}</span>}</h2>
         <div class="h-acc" data-acc>{d.items.map((it) => <div class="h-acc-item" data-rv data-acc-item><div class="h-acc-head" data-acc-head tabindex="0" role="button"><div>{it.title}</div><div class="h-acc-ico"><div class="h-acc-ico-h"></div><div class="h-acc-ico-v" data-acc-v></div></div></div><div class="h-acc-panel" data-acc-panel><p class="h-acc-text">{it.text}</p></div></div>)}</div>
-        <div class="h-mt46" data-rv><a href={d.button.href} class="h-btn-line w-inline-block" data-btn><div>{d.button.label}</div><img src="/icons/ico-fleche-nuit.svg" loading="lazy" alt="" class="h-ico16" /></a></div>
+        <div class="h-mt46" data-rv><a href={d.button.href} class="h-btn-line w-inline-block" data-btn><div>{d.button.label}</div><img src={u('/icons/ico-fleche-nuit.svg')} loading="lazy" alt="" class="h-ico16" /></a></div>
       </div>
     </div>
   </div>

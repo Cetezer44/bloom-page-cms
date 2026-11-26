@@ -7,7 +7,7 @@ function fg(){if(!g)return;var k=(P.getBoundingClientRect().width/P.offsetWidth)
 var ft;addEventListener("resize",function(){clearTimeout(ft);ft=setTimeout(fg,60)});addEventListener("load",fg);fg();
 /* fleur ASCII à droite de l'encart (même moteur que Home - Animation). INK = couleur de la fleur pour chaque étape (teintes du carré, éclaircies pour rester lisibles sur le bleu nuit) */
 var il=d.querySelector(".h-illus"),pin=d.querySelector("[data-pin]"),bl=null,INK=["#2fb8c8","#4f86d6","#8a78d8","#f29161"],cur=[47,184,200],traf=0;
-if(il&&window.BloomASCII){var a=d.createElement("div");a.className="h-ascii";a.dataset.src="/media/bloom-atlas.webp";a.dataset.ink=INK[0];a.dataset.bg="transparent";a.dataset.cell="6";a.dataset.fit="cover";a.dataset.duration="7";il.appendChild(a);try{bl=window.BloomASCII.init(a)}catch(e){a.remove();bl=null}}
+if(il&&window.BloomASCII){var a=d.createElement("div");a.className="h-ascii";a.dataset.src=(window.BLOOM_BASE||"")+"/media/bloom-atlas.webp";a.dataset.ink=INK[0];a.dataset.bg="transparent";a.dataset.cell="6";a.dataset.fit="cover";a.dataset.duration="7";il.appendChild(a);try{bl=window.BloomASCII.init(a)}catch(e){a.remove();bl=null}}
 /* éclosion pilotée par le scroll à travers les quatre étapes (pleine éclosion à 85 % du parcours) ; en boucle automatique quand l'écran n'est pas épinglé */
 if(bl&&bl.gl&&pin){var orig=bl._progress;bl._progress=function(t){var st=pin.firstElementChild,pr=pin.getBoundingClientRect(),sr=st.getBoundingClientRect(),tot=pr.height-sr.height;if(this.reduced||tot<40){this.o.mode="auto";return orig.call(this,t)}this.o.mode="scroll";return Math.max(0,Math.min(1,(sr.top-pr.top)/tot/.85))*119}}
 function hx(c){return"#"+c.map(function(v){return("0"+Math.round(v).toString(16)).slice(-2)}).join("")}
